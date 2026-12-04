@@ -1,13 +1,11 @@
-# Emissor NFS-e Backup
+Emissor NFS-e Backup
+O Emissor de Notas para Afiliados Shopee é um programa de computador que emite as notas fiscais de serviço (NFS-e) dos afiliados da Shopee.
 
-Programa de computador que emite notas fiscais de serviço (NFS-e) para
-afiliados da Shopee e guarda cópias de segurança no Google Drive do
-próprio usuário.
+Ele pode guardar uma cópia de segurança (backup) dos dados de cada usuário no Google Drive do próprio usuário. Para isso, a pessoa autoriza o programa na tela do Google.
 
-O programa roda só no computador do usuário. Não há site, servidor
-nem cadastro. As cópias de segurança vão cifradas para a conta do
-Google Drive do próprio usuário, numa pasta criada pelo programa.
+O programa roda só no computador do usuário. Não há site, servidor nem cadastro.
+As cópias vão para uma pasta criada pelo programa no Drive do usuário. Se ele quiser, vão cifradas, com uma senha que só ele conhece.
+O programa só enxerga os arquivos que ele mesmo criou no Drive. Ele não vê nenhum outro arquivo.
+Política de privacidade
 
-[Política de privacidade](privacidade.html)
-
-Contato: [seu e-mail]
+Contato: [e-mail de contato]
